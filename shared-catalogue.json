@@ -1,6 +1,6 @@
 {
   "Name": "Debra Community Catalogue",
-  "UpdatedAt": "2026-12-18T14:05:25.4328491Z",
+  "UpdatedAt": "2026-12-19T12:08:45.4007216Z",
   "ManifestUrl": null,
   "Tracks": [
     {
@@ -11602,6 +11602,26 @@
       "IsNew": false,
       "NewSortRank": 1,
       "PostedAtSortTicks": 639009952704510000
+    },
+    {
+      "Id": "1054019540520022066_1583818215073521685_1583818214956343366",
+      "StyleName": "\uD83C\uDF38\uFF5Cmusic-dl-anime",
+      "StyleSortOrder": 4,
+      "Title": "DebraYume GTO - Poison",
+      "SourceFileName": "DebraYume_GTO_-_Poison.mid",
+      "DurationMs": 0,
+      "DisplayTitle": "GTO - Poison",
+      "GuildId": 1054017185745485884,
+      "ChannelId": 1054019540520022066,
+      "MessageId": 1583818215073521685,
+      "AttachmentId": "1583818214956343366",
+      "DownloadUrl": "",
+      "CachedFilePath": null,
+      "BundledMidiPath": "catalogue-pack/\uD83C\uDF38\uFF5Cmusic-dl-anime/DebraYume_GTO_-_Poison.mid",
+      "PostedAt": "2026-12-19T07:08:08.393-05:00",
+      "IsNew": true,
+      "NewSortRank": 0,
+      "PostedAtSortTicks": 639332788883930000
     },
     {
       "Id": "1054019540520022066_1503098551507353600_1503098551528456192",
