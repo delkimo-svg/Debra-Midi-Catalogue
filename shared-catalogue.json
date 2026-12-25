@@ -1,6 +1,6 @@
 {
   "Name": "Debra Community Catalogue",
-  "UpdatedAt": "2026-12-25T16:25:30.5527331Z",
+  "UpdatedAt": "2026-12-25T16:48:12.9917232Z",
   "ManifestUrl": null,
   "Tracks": [
     {
@@ -6962,6 +6962,26 @@
       "IsNew": false,
       "NewSortRank": 1,
       "PostedAtSortTicks": 639000562184880000
+    },
+    {
+      "Id": "1054019353231753256_1586062934159659009_1586062934252068955",
+      "StyleName": "\uD83C\uDFBB\uFF5Cmusic-dl-classic",
+      "StyleSortOrder": 3,
+      "Title": "DebraYume Alexander Motovilov - When the Clouds Cleared",
+      "SourceFileName": "DebraYume_Alexander_Motovilov_-_When_the_Clouds_Cleared.mid",
+      "DurationMs": 0,
+      "DisplayTitle": "Alexander Motovilov - When the Clouds Cleared",
+      "GuildId": 1054017185745485884,
+      "ChannelId": 1054019353231753256,
+      "MessageId": 1586062934159659009,
+      "AttachmentId": "1586062934252068955",
+      "DownloadUrl": "",
+      "CachedFilePath": null,
+      "BundledMidiPath": "catalogue-pack/\uD83C\uDFBB\uFF5Cmusic-dl-classic/DebraYume_Alexander_Motovilov_-_When_the_Clouds_Cleared.mid",
+      "PostedAt": "2026-12-25T11:47:51.128-05:00",
+      "IsNew": true,
+      "NewSortRank": 0,
+      "PostedAtSortTicks": 639338140711280000
     },
     {
       "Id": "1054019353231753256_1459981226843570238_1459981226885644341",
