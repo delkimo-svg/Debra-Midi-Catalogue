@@ -1,6 +1,6 @@
 {
   "Name": "Debra Community Catalogue",
-  "UpdatedAt": "2026-12-25T18:45:17.8545138Z",
+  "UpdatedAt": "2026-12-25T19:57:04.3881548Z",
   "ManifestUrl": null,
   "Tracks": [
     {
@@ -11302,6 +11302,26 @@
       "IsNew": false,
       "NewSortRank": 1,
       "PostedAtSortTicks": 639146448481070000
+    },
+    {
+      "Id": "1054019540520022066_1586110432676937830_1586110432811421706",
+      "StyleName": "\uD83C\uDF38\uFF5Cmusic-dl-anime",
+      "StyleSortOrder": 4,
+      "Title": "DebraYume Bleach - RASEN Acoustic Ver.",
+      "SourceFileName": "DebraYume_Bleach_-_RASEN_Acoustic_Ver..mid",
+      "DurationMs": 0,
+      "DisplayTitle": "Bleach - RASEN Acoustic Ver.",
+      "GuildId": 1054017185745485884,
+      "ChannelId": 1054019540520022066,
+      "MessageId": 1586110432676937830,
+      "AttachmentId": "1586110432811421706",
+      "DownloadUrl": "",
+      "CachedFilePath": null,
+      "BundledMidiPath": "catalogue-pack/\uD83C\uDF38\uFF5Cmusic-dl-anime/DebraYume_Bleach_-_RASEN_Acoustic_Ver..mid",
+      "PostedAt": "2026-12-25T14:56:35.657-05:00",
+      "IsNew": true,
+      "NewSortRank": 0,
+      "PostedAtSortTicks": 639338253956570000
     },
     {
       "Id": "1054019540520022066_1447373328384786502_1447373328628060270",
